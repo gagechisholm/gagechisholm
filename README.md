@@ -22,7 +22,8 @@ work       communications systems and network operations
 focus      blue team security, detection engineering, network security
 building   detections, automation, production software
 certified  CompTIA Security+
-studying   CCNA | Network+
+studying   CCNA
+planned    Splunk Core Power User
 ```
 
 I work in military communications and network operations and am transitioning into cybersecurity.
@@ -185,7 +186,7 @@ This one was less about Minecraft and more about digging through third-party cod
 <div align="center">
 
 ![CCNA](https://img.shields.io/badge/CCNA-IN_PROGRESS-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)
-![Network+](https://img.shields.io/badge/Network%2B-IN_PROGRESS-C8202F?style=for-the-badge)
+![Splunk Core Power User](https://img.shields.io/badge/Splunk_Core_Power_User-PLANNED-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security%2B-CERTIFIED-C8202F?style=for-the-badge)
 
 </div>
