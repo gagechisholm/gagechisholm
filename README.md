@@ -140,13 +140,15 @@ Includes usage telemetry, monetization, automated reporting, AI-generated player
 
 <br>
 
-### Chisels & Bits Shader Compatibility Patch (1.2k Downloads)
+### Chisels & Bits Shader Compatibility Patch (3,600+ Downloads)
 
 [![Repository](https://img.shields.io/badge/GitHub-chisels--bits--shader--compat-181717?style=flat-square\&logo=github)](https://github.com/gagechisholm/chisels-bits-shader-compat)
 
 Tracked down a rendering crash involving Chisels & Bits, Scena, Iris, and Sodium on Minecraft 1.21.1.
 
 The issue came from Scena using an outdated Iris rendering path. The patch replaces the incompatible handler with the current `VertexEncoderInterface` path while leaving unknown implementations untouched.
+
+The patch reached **3,687 [CurseForge downloads](https://www.curseforge.com/minecraft/mc-mods/chisels-bits-shader-compat-unofficial)** as of November 28, 2026. Four independent modpacks included it: [Stargate: ReLeveled](https://www.curseforge.com/minecraft/modpacks/stargate-releveled/files/9251295), [STYGION Aeronautics](https://www.curseforge.com/minecraft/modpacks/stygion-aeronautics/files/9302392/additional-files), [Humble Attack 3](https://www.curseforge.com/minecraft/modpacks/humble-attack-3/relations/dependencies), and [KevinNation Season 4](https://kevin-nation.com/index.php?page=mods). STYGION called out the patch in its crash-fix notes.
 
 `Java 21` `NeoForge` `Gradle` `Mixin` `Iris` `Sodium`
 
